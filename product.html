@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite | Product Details</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <span>FreshBite</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="login.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+            <a href="cart.html" class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= PRODUCT ================= -->
+
+    <section class="product-section">
+
+        <div class="product-container">
+
+            <!-- LEFT -->
+
+            <div class="product-image">
+
+                <img id="productImage" src="" alt="Food">
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="product-details">
+
+                <span class="product-tag">
+                    🔥 Chef Recommended
+                </span>
+
+                <h1 id="productName">
+                    Loading...
+                </h1>
+
+                <div class="product-rating">
+
+                    ⭐ <span id="productRating"></span>
+
+                    <span class="delivery">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <span id="productDelivery"></span>
+
+                    </span>
+
+                </div>
+
+                <div class="price-section">
+
+                    <span class="current-price" id="productPrice">
+                    </span>
+
+                    <span class="old-price" id="productOldPrice">
+                    </span>
+
+                </div>
+
+                <p id="productDescription">
+
+                    Loading description...
+
+                </p>
+
+                <!-- FEATURES -->
+
+                <div class="product-features">
+
+                    <div>
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        Fresh Ingredients
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        Free Delivery
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-shield"></i>
+
+                        Safe Packaging
+
+                    </div>
+
+                </div>
+
+                <!-- QUANTITY -->
+
+                <div class="quantity-box">
+
+                    <button id="minusBtn">−</button>
+
+                    <span id="qty">1</span>
+
+                    <button id="plusBtn">+</button>
+
+                </div>
+
+                <!-- BUTTONS -->
+
+                <div class="product-buttons">
+
+                    <button id="addCartBtn">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add To Cart
+
+                    </button>
+
+                    <button id="buyNowBtn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= INGREDIENTS ================= -->
+
+    <section class="ingredients">
+
+        <h2>Ingredients</h2>
+
+        <div class="ingredient-grid">
+
+            <div>🧀 Premium Cheese</div>
+
+            <div>🥬 Fresh Vegetables</div>
+
+            <div>🍅 Tomato Sauce</div>
+
+            <div>🌿 Italian Herbs</div>
+
+            <div>🧄 Garlic</div>
+
+            <div>🫒 Olive Oil</div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NUTRITION ================= -->
+
+    <section class="nutrition">
+
+        <h2>Nutrition Facts</h2>
+
+        <table>
+
+            <tr>
+                <td>Calories</td>
+                <td>540 kcal</td>
+            </tr>
+
+            <tr>
+                <td>Protein</td>
+                <td>24 g</td>
+            </tr>
+
+            <tr>
+                <td>Carbohydrates</td>
+                <td>48 g</td>
+            </tr>
+
+            <tr>
+                <td>Fat</td>
+                <td>18 g</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- ================= RELATED ================= -->
+
+    <section class="related-products">
+
+        <h2>You May Also Like</h2>
+
+        <div class="related-grid" id="relatedGrid">
+
+            <!-- Loaded using JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section class="reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    Amazing taste and fast delivery!
+
+                </p>
+
+                <h4>Rahul</h4>
+
+            </div>
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    Fresh ingredients and premium quality.
+
+                </p>
+
+                <h4>Priya</h4>
+
+            </div>
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    Definitely ordering again!
+
+                </p>
+
+                <h4>Arjun</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>FreshBite</h2>
+
+        <p>Delicious food delivered to your doorstep.</p>
+
+        <div class="social-icons">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+
+        </div>
+
+        <p class="copyright">
+
+            ©️ 2026 FreshBite. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/data.js"></script>
+    <script src="js/product.js"></script>
+
+</body>
+
+</html>

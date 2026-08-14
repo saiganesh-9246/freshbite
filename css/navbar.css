@@ -1,0 +1,331 @@
+/* =========================
+   GOOGLE FONT RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* =========================
+        NAVBAR
+========================= */
+
+.navbar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+
+    background: rgba(255, 255, 255, .92);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+
+    z-index: 1000;
+
+    transition: .4s;
+
+}
+
+/* =========================
+        LOGO
+========================= */
+
+.logo {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    cursor: pointer;
+
+}
+
+.logo i {
+
+    color: #ff5a1f;
+
+    font-size: 34px;
+
+}
+
+.logo span {
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    color: #222;
+
+}
+
+/* =========================
+      NAV LINKS
+========================= */
+
+.nav-links {
+
+    display: flex;
+
+    gap: 35px;
+
+    list-style: none;
+
+}
+
+.nav-links li a {
+
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    position: relative;
+
+    transition: .3s;
+
+}
+
+/* underline animation */
+
+.nav-links li a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+
+    height: 3px;
+
+    background: #ff5a1f;
+
+    border-radius: 10px;
+
+    transition: .35s;
+
+}
+
+.nav-links li a:hover {
+
+    color: #ff5a1f;
+
+}
+
+.nav-links li a:hover::after {
+
+    width: 100%;
+
+}
+
+.nav-links .active {
+
+    color: #ff5a1f;
+
+}
+
+.nav-links .active::after {
+
+    width: 100%;
+
+}
+
+/* =========================
+        NAV ICONS
+========================= */
+
+.nav-icons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+}
+
+.nav-icons a {
+
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 22px;
+
+    transition: .3s;
+
+}
+
+.nav-icons a:hover {
+
+    color: #ff5a1f;
+
+    transform: translateY(-3px);
+
+}
+
+/* =========================
+      CART BUTTON
+========================= */
+
+.cart-btn {
+
+    position: relative;
+
+}
+
+/* Cart Counter */
+
+#cart-count {
+
+    position: absolute;
+
+    top: -10px;
+
+    right: -10px;
+
+    width: 22px;
+
+    height: 22px;
+
+    background: #ff3b30;
+
+    color: #fff;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    animation: bounce 2s infinite;
+
+}
+
+/* =========================
+        BUTTONS
+========================= */
+
+.primary-btn {
+
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background: #ff5a1f;
+
+    color: #fff;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .35s;
+
+}
+
+.primary-btn:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(255, 90, 31, .35);
+
+}
+
+.secondary-btn {
+
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    border: 2px solid #ff5a1f;
+
+    color: #ff5a1f;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .35s;
+
+}
+
+.secondary-btn:hover {
+
+    background: #ff5a1f;
+
+    color: #fff;
+
+}
+
+/* =========================
+      SCROLL EFFECT
+========================= */
+
+.navbar.scrolled {
+
+    padding: 14px 8%;
+
+    background: #fff;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+
+}
+
+/* =========================
+        ANIMATIONS
+========================= */
+
+@keyframes bounce {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}

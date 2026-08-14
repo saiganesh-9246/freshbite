@@ -1,0 +1,211 @@
+/* ==========================================
+            ABOUT PAGE
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f9fb;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+            HERO
+========================================== */
+
+.about-hero {
+    background: linear-gradient(135deg, #ff6b35, #ff914d);
+    color: #fff;
+    text-align: center;
+    padding: 140px 20px 80px;
+}
+
+.about-hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.about-hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+            ABOUT
+========================================== */
+
+.about-section {
+    width: 90%;
+    max-width: 1300px;
+    margin: 80px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+}
+
+.about-content h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 35px;
+    background: #ff5a1f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.about-btn:hover {
+    background: #e84b12;
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+            STATS
+========================================== */
+
+.stats {
+    width: 90%;
+    max-width: 1300px;
+    margin: 80px auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 45px 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+}
+
+.stat-card h2 {
+    color: #ff5a1f;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #666;
+    font-size: 17px;
+}
+
+/* ==========================================
+        WHY CHOOSE US
+========================================== */
+
+.why-us {
+    width: 90%;
+    max-width: 1300px;
+    margin: 90px auto;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.why-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 45px 30px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.why-card:hover {
+    transform: translateY(-10px);
+}
+
+.why-card {
+    font-size: 55px;
+}
+
+.why-card h3 {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.why-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* ==========================================
+            RESPONSIVE
+========================================== */
+
+@media(max-width:992px) {
+
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .about-hero h1 {
+        font-size: 42px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+}

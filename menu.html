@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite | Menu</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <span>FreshBite</span>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="menu.html" class="active">Menu</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="login.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+            <a href="cart.html" class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= MENU HERO ================= -->
+
+    <section class="menu-hero">
+
+        <h1>Explore Our Delicious Menu</h1>
+
+        <p>
+            Freshly prepared meals from the best chefs.
+        </p>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input type="text" id="searchInput" placeholder="Search your favourite food...">
+
+        </div>
+
+    </section>
+
+    <!-- ================= FILTERS ================= -->
+
+    <section class="filters">
+
+        <button class="filter-btn active" data-category="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="pizza">
+            Pizza
+        </button>
+
+        <button class="filter-btn" data-category="burger">
+            Burger
+        </button>
+
+        <button class="filter-btn" data-category="biryani">
+            Biryani
+        </button>
+
+        <button class="filter-btn" data-category="pasta">
+            Pasta
+        </button>
+
+        <button class="filter-btn" data-category="drinks">
+            Drinks
+        </button>
+
+        <button class="filter-btn" data-category="dessert">
+            Dessert
+        </button>
+        <button class="filter-btn" data-category="Curries">
+            Curries
+        </button>
+    </section>
+
+    <!-- ================= FOOD GRID ================= -->
+
+    <section class="menu-container">
+
+        <div id="foodGrid" class="food-grid">
+
+            <!-- JavaScript will load food cards -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= FLOATING CART ================= -->
+
+    <a href="cart.html" class="floating-cart">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span id="floating-count">0</span>
+
+    </a>
+
+    <!-- ================= TOAST ================= -->
+
+    <div id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastMessage">
+
+            Added to Cart
+
+        </span>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <div class="footer-container">
+
+            <!-- About -->
+            <div>
+                <h2>FreshBite</h2>
+                <p>Delicious food delivered to your doorstep.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3>Contact</h3>
+                <p>📞 +91 98765 43210</p>
+                <p>📧 support@freshbite.com</p>
+                <p>📍 Hyderabad, India</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            ©️ 2026 FreshBite. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

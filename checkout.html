@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite | Checkout</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+            NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <span>FreshBite</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- =========================
+          CHECKOUT
+    ========================== -->
+
+    <section class="checkout-section">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-container">
+
+            <!-- =========================
+                 DELIVERY FORM
+            ========================== -->
+
+            <div class="checkout-form">
+
+                <div class="checkout-badge">
+                    🔒 Secure Checkout
+                </div>
+
+                <h2>Delivery Details</h2>
+
+                <form id="checkoutForm">
+
+                    <input type="text" id="name" placeholder="Full Name" required>
+
+                    <input type="email" id="email" placeholder="Email Address" required>
+
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+                    <textarea id="address" rows="5" placeholder="Delivery Address" required></textarea>
+
+                    <select id="payment">
+
+                        <option value="COD">
+                            Cash on Delivery
+                        </option>
+
+                        <option value="UPI">
+                            UPI
+                        </option>
+
+                        <option value="Card">
+                            Debit / Credit Card
+                        </option>
+
+                    </select>
+
+                    <button type="submit">
+
+                        <i class="fa-solid fa-lock"></i>
+                        Place Order
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- =========================
+                 ORDER SUMMARY
+            ========================== -->
+
+            <div class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="orderItems">
+
+                    <!-- Items inserted using JS -->
+
+                </div>
+
+                <hr>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subTotal">₹0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="deliveryCharge">FREE</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>GST (5%)</span>
+                    <span id="gstAmount">₹0</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-row total-row">
+
+                    <span>Grand Total</span>
+
+                    <span id="grandTotal">₹0</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+          SUCCESS MODAL
+    ========================== -->
+
+    <div id="successModal" class="success-modal">
+
+        <div class="success-box">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h2>Order Placed Successfully!</h2>
+
+            <p>
+                Thank you for ordering with FreshBite.
+                <br>
+                Your delicious food is on its way.
+            </p>
+
+            <button onclick="window.location.href='index.html'">
+
+                Back to Home
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+          FOOTER
+    ========================== -->
+
+    <footer>
+
+        <h2>FreshBite</h2>
+
+        <p>Fresh Food • Fast Delivery</p>
+
+        <p>&copy; 2026 FreshBite. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="js/checkout.js"></script>
+
+</body>
+
+</html>

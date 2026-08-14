@@ -1,0 +1,439 @@
+/* ==========================================
+            CART PAGE
+========================================== */
+
+body {
+    background: #f8f9fb;
+}
+
+/* ==========================================
+            CART SECTION
+========================================== */
+
+.cart-section {
+    padding: 120px 8% 80px;
+}
+
+.cart-section h1 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+/* ==========================================
+            LAYOUT
+========================================== */
+
+.cart-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* ==========================================
+            CART ITEMS
+========================================== */
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cart-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.cart-card:hover {
+    transform: translateY(-6px);
+}
+
+.cart-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.cart-info {
+    flex: 1;
+}
+
+.cart-info h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.cart-info p {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.cart-price {
+    color: #ff5a1f;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ==========================================
+            QUANTITY
+========================================== */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.quantity-controls button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #ff5a1f;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.quantity-controls button:hover {
+    transform: scale(1.08);
+}
+
+.quantity-controls span {
+    min-width: 30px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* ==========================================
+            REMOVE BUTTON
+========================================== */
+
+.remove-btn {
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.remove-btn:hover {
+    background: #e60000;
+}
+
+/* ==========================================
+            ORDER SUMMARY
+========================================== */
+
+.cart-summary {
+
+    background: #fff;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+
+    position: sticky;
+
+    top: 100px;
+
+}
+
+.cart-summary h2 {
+
+    margin-bottom: 25px;
+
+    color: #222;
+
+}
+
+.summary-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 18px 0;
+
+    font-size: 17px;
+
+}
+
+.total {
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    color: #ff5a1f;
+
+}
+
+.cart-summary hr {
+
+    margin: 20px 0;
+
+    border: none;
+
+    border-top: 1px solid #eee;
+
+}
+
+/* ==========================================
+            COUPON
+========================================== */
+
+.coupon-box {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin: 30px 0;
+
+}
+
+.coupon-box input {
+
+    flex: 1;
+
+    padding: 14px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 15px;
+
+}
+
+.coupon-box input:focus {
+
+    border-color: #ff5a1f;
+
+}
+
+.coupon-box button {
+
+    padding: 14px 22px;
+
+    border: none;
+
+    background: #ff5a1f;
+
+    color: #fff;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.coupon-box button:hover {
+
+    background: #e84a12;
+
+}
+
+/* ==========================================
+            CHECKOUT BUTTON
+========================================== */
+
+.checkout-btn {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #28a745;
+
+    color: #fff;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.checkout-btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 25px rgba(40, 167, 69, .25);
+
+}
+
+/* ==========================================
+            EMPTY CART
+========================================== */
+
+.empty-cart {
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+}
+
+.empty-cart img {
+
+    width: 220px;
+
+    margin-bottom: 25px;
+
+}
+
+.empty-cart h2 {
+
+    font-size: 34px;
+
+    margin-bottom: 15px;
+
+}
+
+.empty-cart p {
+
+    color: #666;
+
+    margin-bottom: 30px;
+
+}
+
+.empty-cart a {
+
+    display: inline-block;
+
+    background: #ff5a1f;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    padding: 14px 30px;
+
+    border-radius: 50px;
+
+    transition: .3s;
+
+}
+
+.empty-cart a:hover {
+
+    background: #e84a12;
+
+}
+
+/* ==========================================
+            RESPONSIVE
+========================================== */
+
+@media(max-width:992px) {
+
+    .cart-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .cart-summary {
+
+        position: static;
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .cart-card {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .cart-card img {
+
+        width: 180px;
+
+        height: 180px;
+
+    }
+
+    .coupon-box {
+
+        flex-direction: column;
+
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .cart-section {
+
+        padding: 100px 20px 50px;
+
+    }
+
+    .cart-section h1 {
+
+        font-size: 30px;
+
+    }
+
+    .cart-summary {
+
+        padding: 20px;
+
+    }
+
+    .summary-row {
+
+        font-size: 15px;
+
+    }
+
+    .checkout-btn {
+
+        font-size: 16px;
+
+    }
+
+}

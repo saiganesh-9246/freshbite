@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite | Order Delicious Food Online</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <span>FreshBite</span>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html" class="active">Home</a></li>
+
+            <li><a href="menu.html">Menu</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="login.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+            <a href="cart.html" class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <span class="offer-tag">
+                🔥 Flat 40% OFF Today
+            </span>
+
+            <h1>
+
+                Delicious Food
+
+                <span>Delivered Fast</span>
+
+            </h1>
+
+            <p>
+
+                Fresh ingredients, top restaurants, quick delivery.
+
+                Discover your favourite meals with FreshBite.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="menu.html" class="primary-btn">
+
+                    Order Now
+
+                </a>
+
+                <a href="#recommended" class="secondary-btn">
+
+                    Explore
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900" alt="Hero">
+        </div>
+
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card" onclick="goToCategory('pizza')">
+                <span>🍕</span>
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('burger')">
+                <span>🍔</span>
+                <h3>Burger</h3>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('pasta')">
+                <span>🍝</span>
+                <h3>Pasta</h3>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('Curries')">
+                <span>🍛</span>
+                <h3>Curries</h3>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('chicken')">
+                <span>🍗</span>
+                <h3>Chicken</h3>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('drinks')">
+                <span>🥤</span>
+                <h3>Drinks</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TODAY SPECIAL ================= -->
+
+    <section class="chef-special">
+
+        <div class="special-content">
+
+            <div class="left">
+
+                <span>Chef's Special</span>
+
+                <h2>
+
+                    Grilled Chicken Supreme
+
+                </h2>
+
+                <p>
+
+                    Tender grilled chicken topped with herbs,
+
+                    fresh vegetables and creamy sauce.
+
+                </p>
+
+                <h3>₹349</h3>
+
+                <button>
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+            <div class="right">
+                <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=900" alt="Chef Special">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= RECOMMENDED ================= -->
+
+    <section id="recommended" class="recommended">
+
+        <h2>Recommended For You</h2>
+
+        <div class="food-container">
+
+            <!-- JS Loads Cards Here -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="features">
+
+        <h2>Why Choose FreshBite?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                🚚
+
+                <h3>Fast Delivery</h3>
+
+                <p>Delivered within 30 minutes.</p>
+
+            </div>
+
+            <div class="feature-card">
+
+                🍴
+
+                <h3>Fresh Ingredients</h3>
+
+                <p>Healthy & hygienic food.</p>
+
+            </div>
+
+            <div class="feature-card">
+
+                💳
+
+                <h3>Secure Payment</h3>
+
+                <p>100% Safe Checkout.</p>
+
+            </div>
+
+            <div class="feature-card">
+
+                ⭐
+
+                <h3>Top Rated</h3>
+
+                <p>Trusted by thousands.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section class="reviews">
+
+        <h2>Happy Customers</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    Amazing food and super quick delivery.
+
+                </p>
+
+                <h4>- Rahul</h4>
+
+            </div>
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    The pizza tasted incredible!
+
+                </p>
+
+                <h4>- Priya</h4>
+
+            </div>
+
+            <div class="review-card">
+
+                ⭐⭐⭐⭐⭐
+
+                <p>
+
+                    Affordable and delicious meals.
+
+                </p>
+
+                <h4>- Arjun</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>Get Latest Offers</h2>
+
+        <p>
+
+            Subscribe and receive exciting discounts.
+
+        </p>
+
+        <div class="newsletter-box">
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>
+
+                Subscribe
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>FreshBite</h2>
+
+        <p>
+
+            Delicious food delivered to your doorstep.
+
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fab fa-facebook"></i>
+
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-twitter"></i>
+
+            <i class="fab fa-youtube"></i>
+
+        </div>
+
+        <p class="copyright">
+
+            ©️ 2026 FreshBite. All Rights Reserved.
+
+        </p>
+
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,170 @@
+/* ==========================================
+            TABLETS (1024px)
+========================================== */
+
+@media (max-width:1024px) {
+
+    section {
+        padding: 70px 5%;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .hero {
+        gap: 40px;
+    }
+
+    .hero-left h1 {
+        font-size: 50px;
+    }
+
+    .special-content {
+        gap: 40px;
+    }
+
+}
+
+/* ==========================================
+            TABLETS (768px)
+========================================== */
+
+@media (max-width:768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .hero-left h1 {
+        font-size: 42px;
+    }
+
+    .hero-left p {
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .special-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .special-content p {
+        margin: auto;
+    }
+
+    .newsletter-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter-box input {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================
+            MOBILE (576px)
+========================================== */
+
+@media (max-width:576px) {
+
+    section {
+        padding: 60px 20px;
+    }
+
+    .logo span {
+        font-size: 24px;
+    }
+
+    .hero-left h1 {
+        font-size: 34px;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+    }
+
+    .categories h2,
+    .recommended h2,
+    .features h2,
+    .reviews h2,
+    .newsletter h2 {
+        font-size: 30px;
+    }
+
+    .special-content h2 {
+        font-size: 34px;
+    }
+
+    .special-content h3 {
+        font-size: 28px;
+    }
+
+    .food-card {
+        width: 100%;
+    }
+
+    .feature-card,
+    .review-card {
+        padding: 25px;
+    }
+
+    .social-icons {
+        gap: 15px;
+    }
+
+    .social-icons i {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+}
+
+/* ==========================================
+            SMALL DEVICES
+========================================== */
+
+@media (max-width:380px) {
+
+    .hero-left h1 {
+        font-size: 28px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .category-card {
+        padding: 25px;
+        font-size: 42px;
+    }
+
+    .category-card h3 {
+        font-size: 18px;
+    }
+
+}
